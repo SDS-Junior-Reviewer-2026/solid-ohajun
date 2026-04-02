@@ -1,6 +1,8 @@
 package birds;
 
-import birds.Penguin;
+import org.junit.jupiter.api.Test;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class PenguinTest {
     @Test
@@ -9,7 +11,6 @@ public class PenguinTest {
         penguin.molt();
         assertEquals(4, penguin.numberOfFeathers);
     }
-
 
     @Test
     public void testItCanSwim() {

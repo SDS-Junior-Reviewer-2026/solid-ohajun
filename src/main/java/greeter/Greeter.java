@@ -1,18 +1,11 @@
 package greeter;
 
-public class Greeter {
+public class Greeter implements GreeterString{
     String formality;
 
     public String greet() {
-        if (this.formality == "formal") {
-            return "Good evening, sir.";
-        } else if (this.formality == "casual") {
-            return "Sup bro?";
-        } else if (this.formality == "intimate") {
-            return "Hello Darling!";
-        } else {
-            return "Hello.";
-        }
+        GreeterString greeterString = GreeterFactory.create(formality);
+        return greeterString.greet();
     }
 
     public void setFormality(String formality) {
